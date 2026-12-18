@@ -179,8 +179,12 @@ prompt-engineering-course/
 ├── project-answers/            # Reference implementations
 │   ├── project-1-test-suite-generator/
 │   └── project-2-bug-triage-assistant/
-├── exercises/                  # Practice exercises
-│   └── practice-prompts.md
+├── exercises/                  # Practice exercises and assessments
+│   ├── practice-prompts.md
+│   ├── contact-page-prompt-writing-test.md (+ answers)
+│   ├── prompt-engineering-assessment-role-based-contact-page.md
+│   └── evaluation-areas/       # 9 prompt-writing tests with answer keys
+├── mcq/                        # MCQs per module + selected 30
 ├── resources/                  # Additional resources
 ├── examples/                   # Example prompts and outputs
 └── templates/                  # Reusable prompt templates
@@ -207,6 +211,8 @@ prompt-engineering-course/
 - 50+ practice prompts
 - Progressive difficulty
 - Answer keys and explanations
+- [MCQs](mcq/) for modules 1-7, plus a [selected 30](mcq/selected-30-mcqs.md)
+- [Prompt-writing tests](exercises/evaluation-areas/README.md) for 9 feature areas, and a [role-based assessment](exercises/prompt-engineering-assessment-role-based-contact-page.md)
 
 ### 🎯 Role-Specific Content
 
