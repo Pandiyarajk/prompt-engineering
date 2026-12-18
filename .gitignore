@@ -1,1 +1,4 @@
 .env
+
+# Cursor plans (agent guidance lives in .claude/)
+.cursor/
