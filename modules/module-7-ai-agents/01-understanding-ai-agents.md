@@ -600,7 +600,7 @@ Your implementation:
 ✅ Monitor costs and set appropriate limits
 
 ### Next Steps
-- Explore [Projects](../projects/) to apply your knowledge
+- Explore [Projects](../../projects/) to apply your knowledge
 - Review [Practice Exercises](../../exercises/practice-prompts.md)
 - Continue with Module 7 when Lesson 2 is available
 

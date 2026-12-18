@@ -1056,7 +1056,7 @@ Congratulations! You've mastered AI-powered development!
 |---------------|-------------|
 | **Advanced prompting** | [Module 6: Advanced Techniques](../module-6-advanced-techniques/README.md) |
 | **AI Agents** | [Module 7: AI Agents](../module-7-ai-agents/README.md) |
-| **Hands-on project** | [Project 3: Code Review Bot](../../projects/project-3-code-review-bot/) |
+| **Hands-on project** | [Project 3: Code Review Bot](../module-8-hands-on-projects/project-3-code-review-bot.md) |
 
 ---
 

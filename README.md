@@ -340,7 +340,7 @@ We welcome contributions! Here's how you can help:
 4. **Create Content:** Add new modules or exercises
 5. **Review PRs:** Help review contributions
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+Open an issue or a pull request on GitHub to contribute.
 
 ---
 
