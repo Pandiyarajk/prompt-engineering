@@ -12,6 +12,22 @@ All notable changes to this course will be documented in this file.
   - Module 7: Custom agent example and heading (GPT-4 → GPT-5.2)
   - Projects & project-answers READMEs: API descriptions (GPT-4 API → GPT-5.2 API)
   - Root README.md and COURSE_SUMMARY.md: OpenAI model references updated to GPT-5.2
+- **MCQ review and cleanup:** Refined `mcq/module1.md`, `mcq/module2.md`, `mcq/module6.md`, and `mcq/module7.md`
+  - Removed duplicate or overlapping questions
+  - Realigned questions to the actual lesson content in `modules/`
+  - Improved consistency, section structure, and answer quality across the MCQ files
+- **Selected 30 MCQs** (`mcq/selected-30-mcqs.md`)
+  - Curated a balanced set of 30 strong questions from Modules 1, 2, 6, and 7
+  - Organized into foundations, structure/settings, best practices, advanced techniques, and AI agents
+- **Module-specific MCQ refinement:** Updated `mcq/module3.md`, `mcq/module4.md`, and `mcq/module5.md`
+  - Reduced each file to 10 stronger questions
+  - Aligned each question set to the actual source lessons in `modules/module-3-*`, `modules/module-4-*`, and `modules/module-5-*`
+  - Removed repetitive generic questions in favor of lesson-specific concepts and examples
+
+### Added
+- **Role-Based Prompt Engineering Assessment (Contact Page)** (`exercises/prompt-engineering-assessment-role-based-contact-page.md`)
+  - Single-prompt assessment: one path per role (QA, Automation, Dev); shared Contact Page scenario; concise task per path
+  - Scoring rubric out of 10 (Specificity, Context Usage, Structure, Output Definition, Practical Value) and performance levels
 
 ## [2.0.0] - Comprehensive Course Enhancement
 
